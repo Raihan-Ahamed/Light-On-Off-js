@@ -1,0 +1,63 @@
+/* common css start */
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul,ol{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+body{
+    font-family: var(--font-family);
+}
+
+/* common css end */
+.btn1{
+  color: white;
+  border: 2px solid black;
+  padding: 16px;
+  background-color: rgb(6, 6, 242);
+ width: 110px;
+  margin-top:30px;
+  display: inline-block;
+  margin-left: 1650px;
+  text-align: center;
+  font-size: 25px;
+  border-radius: 20px;
+  
+}
+.btn1:hover{
+  background-color: #4ED9CB;
+  color: black;
+}
+.btn2{
+  color: white;
+  border: 2px solid black;
+  padding: 16px;
+  
+ width: 110px;
+  margin-top:30px;
+  display: inline-block;
+  
+  text-align: center;
+  font-size: 25px;
+    margin-left: 10px;
+     border-radius: 20px;
+      background-color: black;
+  
+}
+.btn2:hover{
+ background-color: rgb(233, 26, 26);
+}
+#img1{
+    width:460px;
+  display: block;
+  margin:100px auto;
+}
